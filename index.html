@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | Premium Dashboard</title>
+    <meta name="description" content="A premium, highly precise age calculator.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <main class="dashboard">
+        <header class="header">
+            <h1 class="logo">Age Calculator</h1>
+            <p class="subtitle">Precision Time Analytics</p>
+        </header>
+
+        <section class="glass-panel">
+            <div class="control-group">
+                <label for="dob">Select Date of Birth</label>
+                <div class="input-wrapper">
+                    <input type="date" id="dob" name="dob" max="">
+                </div>
+            </div>
+            
+            <div id="results" class="results-container hidden">
+                <div class="metric-card hero-metric">
+                    <div class="metric-value">
+                        <span id="years" class="counter">0</span>
+                    </div>
+                    <div class="metric-label">Years of Existence</div>
+                </div>
+                
+                <div class="metric-grid">
+                    <div class="metric-card">
+                        <div class="metric-value">
+                            <span id="months" class="counter">0</span>
+                        </div>
+                        <div class="metric-label">Months</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">
+                            <span id="days" class="counter">0</span>
+                        </div>
+                        <div class="metric-label">Days</div>
+                    </div>
+                </div>
+
+                <div class="metric-card live-metric">
+                    <div class="live-indicator">
+                        <span class="dot"></span> Live Tracking
+                    </div>
+                    <div class="metric-value">
+                        <span id="total-seconds" class="ticker">0</span>
+                    </div>
+                    <div class="metric-label">Total Seconds Alive</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Made by <span class="creator-name">Rayhan Parvaz</span></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
